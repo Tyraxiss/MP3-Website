@@ -9,129 +9,112 @@
       "id": "the-last-of-me-01",
       "title": "Alive in the Static",
       "duration": 305,
-      "src": "./Albums/The Last Of Me/Brian Smith - Alive in the Static.mp3",
-      "lyricsFile": "./Albums/lyrics/Brian Smith - Alive in the Static.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Alive in the Static.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Alive in the Static.lrc"
     },
     {
       "id": "the-last-of-me-14",
       "title": "Blue-Eyed Angel",
       "duration": 232,
-      "src": "./Albums/The Last Of Me/Brian Smith - Blue-Eyed Angel.mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - Blue-Eyed Angel.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Blue-Eyed Angel.mp3"
     },
     {
       "id": "the-last-of-me-02",
       "title": "Heavy Hollow Ache",
       "duration": 244,
-      "src": "./Albums/The Last Of Me/Brian Smith - Heavy Hollow Ache.mp3",
-      "lyricsFile": "./Albums/lyrics/Brian Smith - Heavy Hollow Ache.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Heavy Hollow Ache.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Heavy Hollow Ache.lrc"
     },
     {
       "id": "the-last-of-me-03",
       "title": "Horrid Shadow",
       "duration": 329,
-      "src": "./Albums/The Last Of Me/Brian Smith - Horrid Shadow.mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - Horrid Shadow.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Horrid Shadow.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Horrid Shadow.lrc"
     },
     {
       "id": "the-last-of-me-15",
       "title": "Morbid Thoughts (Downtrodden)",
       "duration": 250,
-      "src": "./Albums/The Last Of Me/Brian Smith - Morbid Thoughts (Downtrodden).mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - Morbid Thoughts (Downtrodden).lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Morbid Thoughts (Downtrodden).mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Morbid Thoughts (Downtrodden).lrc"
     },
     {
       "id": "the-last-of-me-04",
       "title": "Ridge of the Rising Son",
       "duration": 258,
-      "src": "./Albums/The Last Of Me/Brian Smith - Ridge of the Rising Son.mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - Ridge of the Rising Son.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Ridge of the Rising Son.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Ridge of the Rising Son.lrc"
     },
     {
       "id": "the-last-of-me-05",
       "title": "Static in My Veins",
       "duration": 341,
-      "src": "./Albums/The Last Of Me/Brian Smith - Static in My Veins.mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - Static in My Veins.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Static in My Veins.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Static in My Veins.lrc"
     },
     {
       "id": "the-last-of-me-16",
       "title": "Still Here",
       "duration": 222,
-      "src": "./Albums/The Last Of Me/Brian Smith - Still Here.mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - Still Here.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Still Here.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Still Here.lrc"
     },
     {
       "id": "the-last-of-me-06",
       "title": "The Gutter’s Edge",
       "duration": 319,
-      "src": "./Albums/The Last Of Me/Brian Smith - The Gutter’s Edge.mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - The Gutter’s Edge.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - The Gutter’s Edge.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - The Gutter’s Edge.lrc"
     },
     {
       "id": "the-last-of-me-07",
       "title": "The Shame Within",
       "duration": 294,
-      "src": "./Albums/The Last Of Me/Brian Smith - The Shame Within.mp3",
-      "lyricsFile": "./Albums/lyrics/Brian Smith - The Shame Within.vtt",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - The Shame Within.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - The Shame Within.vtt"
     },
     {
       "id": "the-last-of-me-08",
       "title": "These Stone Walls",
       "duration": 211,
-      "src": "./Albums/The Last Of Me/Brian Smith - These Stone Walls.mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - These Stone Walls.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - These Stone Walls.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - These Stone Walls.lrc"
     },
     {
       "id": "the-last-of-me-09",
       "title": "This Ground Holds (Revised)",
       "duration": 253,
-      "src": "./Albums/The Last Of Me/Brian Smith - This Ground Holds (Revised).mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - This Ground Holds (Revised).lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - This Ground Holds (Revised).mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - This Ground Holds (Revised).lrc"
     },
     {
       "id": "the-last-of-me-10",
       "title": "Truth or Lies (Realized)",
       "duration": 283,
-      "src": "./Albums/The Last Of Me/Brian Smith - Truth or Lies (Realized).mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - Truth or Lies (Realized).lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Truth or Lies (Realized).mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Truth or Lies (Realized).lrc"
     },
     {
       "id": "the-last-of-me-11",
       "title": "Voltage of the Unbroken",
       "duration": 192,
-      "src": "./Albums/The Last Of Me/Brian Smith - Voltage of the Unbroken.mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - Voltage of the Unbroken.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Voltage of the Unbroken.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Voltage of the Unbroken.lrc"
     },
     {
       "id": "the-last-of-me-12",
       "title": "What of Me (Realized)",
       "duration": 299,
-      "src": "./Albums/The Last Of Me/Brian Smith - What of Me (Realized).mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - What of Me (Realized).lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - What of Me (Realized).mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - What of Me (Realized).lrc"
     },
     {
       "id": "the-last-of-me-13",
       "title": "Who'll Remember Me",
       "duration": 239,
-      "src": "./Albums/The Last Of Me/Brian Smith - Who'll Remember Me.mp3",
-      "lyricsFile": "/Albums/lyrics/Brian Smith - Who'll Remember Me.lrc",
-      "lyrics": ""
+      "src": "/Albums/The Last Of Me/Brian Smith - Who'll Remember Me.mp3",
+      "lyricsFile": "/Albums/lyrics/Brian Smith - Who'll Remember Me.lrc"
     }
   ]
 }
